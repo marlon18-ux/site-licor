@@ -1,0 +1,355 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #120909;
+    color: white;
+}
+
+/* MENU */
+
+.header{
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo{
+    font-size: 2rem;
+    color: #f3c56d;
+    font-weight: 800;
+}
+
+.nav-list{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-list a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-list a:hover{
+    color: #f3c56d;
+}
+
+.menu-mobile{
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* HOME */
+
+.home{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 8%;
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+    url('img/banner.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.home-content{
+    max-width: 700px;
+}
+
+.tag{
+    background: #f3c56d;
+    color: black;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-weight: 700;
+}
+
+.home-content h2{
+    font-size: 4rem;
+    margin: 25px 0;
+    line-height: 1.1;
+}
+
+.home-content p{
+    font-size: 1.2rem;
+    color: #ddd;
+    margin-bottom: 30px;
+}
+
+/* BOTÃO */
+
+.btn-whatsapp{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #25d366;
+    color: white;
+    text-decoration: none;
+    padding: 18px 35px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 0 20px rgba(37,211,102,0.5);
+}
+
+.btn-whatsapp:hover{
+    transform: scale(1.08);
+}
+
+.btn-whatsapp i{
+    font-size: 1.3rem;
+}
+
+.grande{
+    margin-top: 30px;
+    font-size: 1.2rem;
+}
+
+/* PRODUTOS */
+
+.produtos{
+    padding: 120px 8%;
+    background: linear-gradient(to bottom, #120909, #220d0d);
+}
+
+.titulo{
+    text-align: center;
+    font-size: 3rem;
+    color: #f3c56d;
+}
+
+.subtitulo{
+    text-align: center;
+    margin-top: 10px;
+    color: #ccc;
+    margin-bottom: 60px;
+}
+
+.cards-produtos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.card{
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 25px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    transition: 0.4s;
+    box-shadow: 0 0 30px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 0 40px rgba(243,197,109,0.3);
+}
+
+.card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card h3{
+    font-size: 1.5rem;
+    padding: 20px 20px 10px;
+    color: #f3c56d;
+}
+
+.card p{
+    padding: 0 20px;
+    color: #ddd;
+    min-height: 90px;
+}
+
+.card strong{
+    display: block;
+    padding: 20px;
+    font-size: 1.5rem;
+    color: #25d366;
+}
+
+.card a{
+    display: block;
+    margin: 0 20px 25px;
+    text-align: center;
+    background: #f3c56d;
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card a:hover{
+    background: white;
+}
+
+/* SOBRE */
+
+.sobre{
+    padding: 120px 8%;
+    background: #1b0b0b;
+}
+
+.sobre-box{
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.sobre-box h2{
+    font-size: 3rem;
+    color: #f3c56d;
+    margin-bottom: 30px;
+}
+
+.sobre-box p{
+    font-size: 1.2rem;
+    line-height: 2;
+    color: #ddd;
+}
+
+/* CONTATO */
+
+.contato{
+    padding: 120px 8%;
+    text-align: center;
+    background: linear-gradient(to bottom, #220d0d, #120909);
+}
+
+.contato h2{
+    font-size: 3rem;
+    color: #f3c56d;
+}
+
+.contato p{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #ddd;
+}
+
+/* RODAPÉ */
+
+footer{
+    padding: 30px;
+    text-align: center;
+    background: black;
+    color: #aaa;
+}
+
+/* WHATS FLUTUANTE */
+
+.whatsapp-flutuante{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 70px;
+    height: 70px;
+    background: #25d366;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-size: 2rem;
+    box-shadow: 0 0 25px rgba(37,211,102,0.7);
+    z-index: 999;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%{
+        transform: scale(1);
+    }
+
+    50%{
+        transform: scale(1.1);
+    }
+
+    100%{
+        transform: scale(1);
+    }
+}
+
+/* RESPONSIVO */
+
+@media(max-width: 900px){
+
+    .nav-list{
+        display: none;
+    }
+
+    .nav-list.ativo{
+        display: flex;
+        position: absolute;
+        top: 80px;
+        right: 20px;
+        left: 20px;
+        flex-direction: column;
+        background: rgba(18, 9, 9, 0.98);
+        padding: 25px;
+        border-radius: 20px;
+        border: 1px solid rgba(243,197,109,0.3);
+        box-shadow: 0 0 30px rgba(0,0,0,0.8);
+        text-align: center;
+        z-index: 1000;
+    }
+
+    .nav-list.ativo li{
+        margin: 10px 0;
+    }
+
+    .nav-list.ativo a{
+        font-size: 1.2rem;
+        color: white;
+    }
+
+    .menu-mobile{
+        display: block;
+        cursor: pointer;
+        z-index: 1001;
+    }
+
+    .home-content h2{
+        font-size: 2.7rem;
+    }
+
+    .titulo,
+    .sobre-box h2,
+    .contato h2{
+        font-size: 2.2rem;
+    }
+
+}
